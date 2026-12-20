@@ -67,3 +67,51 @@ padding: 20px;
 }
 footer a { color: #93c5fd; text-decoration: none; }
 footer a:hover { text-decoration: underline; }
+
+/* Estilo del botón */
+/* 1. Convierte el header en el contenedor de referencia */
+header {
+    position: relative;
+}
+#btn-tema {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: 1px solid #fdfafa;
+    background-color: #f0f0f0;
+    color: #1a1a1a;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+/* Estilos cuando se activa el modo oscuro */
+body.modo-oscuro {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+/* Ajusta también tus contenedores y enlaces en modo oscuro */
+body.modo-oscuro header,
+body.modo-oscuro section,
+body.modo-oscuro footer {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+}
+
+body.modo-oscuro a {
+    color: #64b5f6;
+}
+
+body.modo-oscuro #btn-tema {
+    background-color: #333333;
+    color: #ffffff;
+    border-color: #666666;
+}
+/* Cambia el recuadro azul del encabezado a un degradado oscuro */
+body.modo-oscuro header {
+    background: linear-gradient(135deg, #0d1b2a, #1b263b) !important;
+    color: #ffffff;
+}
+
